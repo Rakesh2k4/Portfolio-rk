@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rakesh Kumar Uppalapati | Frontend Developer</title>
+    <meta name="description"
+        content="Premium, modern personal portfolio of Rakesh Kumar Uppalapati, Frontend Developer.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Preloader -->
+    <div id="loader" class="loader">
+        <div class="loader-content">
+            <div class="loader-logo">RK<span>.</span></div>
+            <div class="progress-bar-container">
+                <div class="progress-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Dynamic Background -->
+    <div class="background-effects">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+        <div class="glow-orb orb-3"></div>
+        <div class="noise-overlay"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar dark-glass" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">RK<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <div class="hero-text reveal-fade-up">
+                <div class="badge-wrap">
+                    <span class="glass-badge">Available for work</span>
+                </div>
+                <h1 class="title">I'm Rakesh Kumar <br> <span class="gradient-text">Uppalapati</span></h1>
+                <h2 class="role typing-container"><span class="typed-text"></span><span class="cursor">&nbsp;</span>
+                </h2>
+                <p class="description">Crafting exceptional, responsive, and aesthetically pleasing web experiences that
+                    blur the line between design and engineering.</p>
+
+                <div class="cta-group">
+                    <a href="#projects" class="btn btn-primary glow-effect">View Projects</a>
+                    <a href="#resume" class="btn btn-secondary">Download Resume</a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Scroll Down</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section-padding">
+        <div class="container">
+            <div class="section-header reveal-fade-up">
+                <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+                <div class="separator"></div>
+            </div>
+
+            <div class="about-content">
+                <div class="about-text glass-card reveal-fade-up">
+                    <div class="about-header">
+                        <div class="icon-circle"><i class="fa-solid fa-code"></i></div>
+                        <h3>Frontend Developer</h3>
+                    </div>
+                    <p>I'm a passionate <strong>Frontend Developer</strong> with a strong focus on creating beautiful,
+                        intuitive, and high-performance user interfaces. I specialize in building complex web
+                        applications that feel simple and natural to use.</p>
+                    <p>With a deep understanding of core web technologies and modern aesthetic principles, I bridge the
+                        gap between design and engineering. My approach combines clean, maintainable code with
+                        pixel-perfect attention to detail.</p>
+                </div>
+
+                <div class="about-visual glass-card reveal-fade-up" style="transition-delay: 200ms;">
+                    <div class="code-window">
+                        <div class="window-header">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <div class="window-body">
+                            <pre><code><span class="keyword">const</span> <span class="variable">developer</span> = {
+    <span class="property">name</span>: <span class="string">'Rakesh Kumar Uppalapati'</span>,
+    <span class="property">role</span>: <span class="string">'Frontend Developer'</span>,
+    <span class="property">loves</span>: [<span class="string">'Coding'</span>, <span class="string">'Design'</span>, <span class="string">'Coffee'</span>],
+    <span class="property">hardWorker</span>: <span class="keyword">true</span>,
+    <span class="method">buildAwesomeWebsites</span>: <span class="keyword">function</span>() {
+        <span class="keyword">return</span> <span class="string">"Pixels to perfection!"</span>;
+    }
+};
+
+<span class="variable">developer</span>.<span class="method">buildAwesomeWebsites</span>();</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section-padding">
+        <div class="container">
+            <div class="section-header reveal-fade-up">
+                <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+                <div class="separator"></div>
+            </div>
+
+            <div class="skills-grid">
+                <div class="skill-card glass-card reveal-fade-up tilt-element">
+                    <div class="skill-icon-wrapper"
+                        style="background: rgba(227, 79, 38, 0.1); border-color: rgba(227, 79, 38, 0.3);">
+                        <i class="fa-brands fa-html5 skill-icon"
+                            style="color: #e34f26; text-shadow: 0 0 10px rgba(227, 79, 38, 0.5);"></i>
+                    </div>
+                    <h3>HTML5</h3>
+                </div>
+
+                <div class="skill-card glass-card reveal-fade-up tilt-element" style="transition-delay: 100ms;">
+                    <div class="skill-icon-wrapper"
+                        style="background: rgba(21, 114, 182, 0.1); border-color: rgba(21, 114, 182, 0.3);">
+                        <i class="fa-brands fa-css3-alt skill-icon"
+                            style="color: #1572b6; text-shadow: 0 0 10px rgba(21, 114, 182, 0.5);"></i>
+                    </div>
+                    <h3>CSS3 & SCSS</h3>
+                </div>
+
+                <div class="skill-card glass-card reveal-fade-up tilt-element" style="transition-delay: 200ms;">
+                    <div class="skill-icon-wrapper"
+                        style="background: rgba(247, 223, 30, 0.1); border-color: rgba(247, 223, 30, 0.3);">
+                        <i class="fa-brands fa-js skill-icon"
+                            style="color: #f7df1e; text-shadow: 0 0 10px rgba(247, 223, 30, 0.5);"></i>
+                    </div>
+                    <h3>JavaScript (ES6+)</h3>
+                </div>
+
+                <div class="skill-card glass-card reveal-fade-up tilt-element" style="transition-delay: 300ms;">
+                    <div class="skill-icon-wrapper"
+                        style="background: rgba(97, 218, 251, 0.1); border-color: rgba(97, 218, 251, 0.3);">
+                        <i class="fa-brands fa-react skill-icon"
+                            style="color: #61dafb; text-shadow: 0 0 10px rgba(97, 218, 251, 0.5);"></i>
+                    </div>
+                    <h3>React.js</h3>
+                </div>
+
+                <div class="skill-card glass-card reveal-fade-up tilt-element" style="transition-delay: 400ms;">
+                    <div class="skill-icon-wrapper"
+                        style="background: rgba(56, 189, 248, 0.1); border-color: rgba(56, 189, 248, 0.3);">
+                        <i class="fa-solid fa-wind skill-icon"
+                            style="color: #38bdf8; text-shadow: 0 0 10px rgba(56, 189, 248, 0.5);"></i>
+                    </div>
+                    <h3>Tailwind CSS</h3>
+                </div>
+                
+                <div class="skill-card glass-card reveal-fade-up tilt-element" style="transition-delay: 500ms;">
+                    <a href="https://github.com/Rakesh2k4" target="_blank" style="text-decoration: none; color: inherit; display: flex; flex-direction: column; align-items: center;">
+                        <div class="skill-icon-wrapper"
+                            style="background: rgba(255, 255, 255, 0.1); border-color: rgba(255, 255, 255, 0.3);">
+                            <i class="fa-brands fa-github skill-icon"
+                                style="color: #ffffff; text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);"></i>
+                        </div>
+                        <h3>Git / GitHub</h3>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects section-padding">
+        <div class="container">
+            <div class="section-header reveal-fade-up">
+                <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+                <div class="separator"></div>
+                <p class="section-subtitle">Selected works that showcase my skills.</p>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card glass-card reveal-fade-up tilt-element project-hover-effect">
+                    <div class="project-img-container"
+                        style="background: linear-gradient(135deg, #1A2980 0%, #26D0CE 100%);">
+                        <div class="project-overlay"></div>
+                        <i class="fa-solid fa-film project-icon-large"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3>Movie Search App</h3>
+                        <p>A dynamic movie discovery platform utilizing REST APIs to fetch and display film details,
+                            ratings, and trailers with a sleek interface.</p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">TMDB API</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-sm btn-primary glow-effect">Live Demo <i
+                                    class="fa-solid fa-external-link-alt"></i></a>
+                            <a href="#" class="btn btn-sm btn-secondary"><i class="fa-brands fa-github"></i> Source</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card glass-card reveal-fade-up tilt-element project-hover-effect"
+                    style="transition-delay: 100ms;">
+                    <div class="project-img-container"
+                        style="background: linear-gradient(135deg, #8E2DE2 0%, #4A00E0 100%);">
+                        <div class="project-overlay"></div>
+                        <i class="fa-solid fa-blog project-icon-large"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3>Modern Blog Website</h3>
+                        <p>A fully responsive, high-performance blog featuring modern typography, reading time
+                            estimation, and markdown parsing capabilities.</p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">Markdown</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-sm btn-primary glow-effect">Live Demo <i
+                                    class="fa-solid fa-external-link-alt"></i></a>
+                            <a href="#" class="btn btn-sm btn-secondary"><i class="fa-brands fa-github"></i> Source</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card glass-card reveal-fade-up tilt-element project-hover-effect"
+                    style="transition-delay: 200ms;">
+                    <div class="project-img-container"
+                        style="background: linear-gradient(135deg, #FF416C 0%, #FF4B2B 100%);">
+                        <div class="project-overlay"></div>
+                        <i class="fa-solid fa-rocket project-icon-large"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3>Responsive Landing Page</h3>
+                        <p>A premium SaaS landing page meticulously crafted with advanced scroll animations,
+                            glassmorphism components, and perfect responsiveness.</p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS Grid</span>
+                            <span class="tech-tag">Vanilla JS</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-sm btn-primary glow-effect">Live Demo <i
+                                    class="fa-solid fa-external-link-alt"></i></a>
+                            <a href="#" class="btn btn-sm btn-secondary"><i class="fa-brands fa-github"></i> Source</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resume Section -->
+    <section id="resume" class="resume section-padding">
+        <div class="container">
+            <div class="resume-wrapper glass-card reveal-fade-up">
+                <div class="resume-decor decor-1"></div>
+                <div class="resume-decor decor-2"></div>
+                <div class="resume-content">
+                    <h2>Ready to add value to your team?</h2>
+                    <p>Get a comprehensive look at my experience, education, and technical skills.</p>
+                </div>
+                <div class="resume-action">
+                    <!-- Added download attribute. Ensure you provide a real PDF link in a real environment -->
+                    <a href="resume.pdf" class="btn btn-primary btn-lg glow-effect" download="Rakesh_Kumar_Resume.pdf">
+                        <i class="fa-solid fa-download"></i> Download Resume
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section-padding">
+        <div class="container">
+            <div class="section-header reveal-fade-up">
+                <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+                <div class="separator"></div>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info glass-card reveal-fade-up">
+                    <div class="contact-text">
+                        <h3>Let's create something extraordinary together.</h3>
+                        <p>I'm currently looking for new opportunities. Whether you have a question or just want to say
+                            hi, I'll try my best to get back to you!</p>
+                    </div>
+
+                    <div class="contact-methods">
+                        <a href="mailto:hello@example.com" class="contact-item group">
+                            <div class="icon-box"><i class="fa-solid fa-envelope"></i></div>
+                            <div class="item-details">
+                                <span class="item-title">Email</span>
+                                <span class="item-value">rakeshkumar.uppalapati@gmail.com</span>
+                            </div>
+                        </a>
+                        <a href="https://www.linkedin.com/in/rakesh-kumar-uppalapati-617864280" class="contact-item group" target="_blank">
+                            <div class="icon-box"><i class="fa-brands fa-linkedin-in"></i></div>
+                            <div class="item-details">
+                                <span class="item-title">LinkedIn</span>
+                                <span class="item-value">Connect with me</span>
+                            </div>
+                        </a>
+                        <a href="https://github.com/Rakesh2k4" class="contact-item group" target="_blank">
+                            <div class="icon-box"><i class="fa-brands fa-github"></i></div>
+                            <div class="item-details">
+                                <span class="item-title">GitHub</span>
+                                <span class="item-value">View my repos</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <form class="contact-form glass-card reveal-fade-up" style="transition-delay: 200ms;" id="contactForm">
+                    <h3 class="form-title">Send a Message</h3>
+                    <div class="form-group">
+                        <input type="text" id="name" required placeholder=" " class="form-control">
+                        <label for="name" class="form-label">Your Name</label>
+                        <div class="input-highlight"></div>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" required placeholder=" " class="form-control">
+                        <label for="email" class="form-label">Email Address</label>
+                        <div class="input-highlight"></div>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" required placeholder=" " class="form-control" rows="4"></textarea>
+                        <label for="message" class="form-label">Your Message</label>
+                        <div class="input-highlight"></div>
+                    </div>
+                    <button type="submit" class="btn btn-primary glow-effect w-100 send-btn">
+                        <span class="btn-text">Send Message</span>
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                    <div class="form-message success-message hidden">
+                        <i class="fa-solid fa-check-circle"></i> Message sent successfully!
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <a href="#home" class="footer-logo">RK<span>.</span></a>
+                <p class="copyright">&copy; <span id="current-year"></span> Rakesh Kumar Uppalapati. All rights
+                    reserved.</p>
+                <div class="social-links footer-socials">
+                    <a href="https://github.com/Rakesh2k4" aria-label="GitHub" class="social-icon" target="_blank"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/rakesh-kumar-uppalapati-617864280" aria-label="LinkedIn" class="social-icon" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="Twitter" class="social-icon"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <a href="#home" class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </a>
+
+    <!-- Main Script -->
+    <script src="script.js"></script>
+</body>
+
+</html>
